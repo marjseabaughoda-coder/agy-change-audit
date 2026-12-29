@@ -1,0 +1,18 @@
+{
+  "name": "agy-change-audit",
+  "displayName": "Antigravity 改动审计",
+  "description": "自动记录 Antigravity 对电脑所做的一切改动（文件增删改、终端命令及工作区/Git/环境变量/启动项/包副作用），提供本地 Web 可视化审计面板、历史会话导入与报告导出。",
+  "version": "1.0.0",
+  "author": {
+    "name": "marjseabaughoda-coder",
+    "url": "https://github.com/marjseabaughoda-coder"
+  },
+  "homepage": "https://github.com/marjseabaughoda-coder/agy-change-audit",
+  "repository": "https://github.com/marjseabaughoda-coder/agy-change-audit",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "查看反重力最近对我电脑做了哪些改动",
+    "打开反重力改动审计的本地 Web 面板",
+    "导出今天反重力对我电脑的完整改动审计报告"
+  ]
+}

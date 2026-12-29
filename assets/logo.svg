@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="shieldGrad" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="36" y1="64" x2="92" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 14L22 30v30c0 28.5 17.9 51.7 42 56 24.1-4.3 42-27.5 42-56V30L64 14z"
+        fill="url(#shieldGrad)" stroke="#1E1B4B" stroke-opacity="0.22" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 23L30 36v24c0 23.2 14.3 42.3 34 46.2 19.7-3.9 34-23 34-46.2V36L64 23z"
+        fill="#0F172A" fill-opacity="0.22"/>
+  <polyline points="35,66 49,66 56,48 66,82 74,58 81,66 93,66"
+            fill="none" stroke="url(#pulseGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="93" cy="66" r="4.5" fill="#34D399"/>
+</svg>

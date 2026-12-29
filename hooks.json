@@ -1,0 +1,43 @@
+{
+  "agy-change-audit-recorder": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "hooks\\run_hook.cmd",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "hooks\\run_hook.cmd",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "hooks\\run_hook.cmd",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "hooks\\run_hook.cmd",
+        "timeout": 10
+      }
+    ]
+  }
+}
