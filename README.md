@@ -38,7 +38,7 @@
 ```powershell
 git clone https://github.com/marjseabaughoda-coder/agy-change-audit.git
 cd agy-change-audit
-.\install.ps1
+powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
 ### macOS / Linux
